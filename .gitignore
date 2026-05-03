@@ -1,9 +1,13 @@
-# Data (never track)
-data/
+# Data (never track contents, but allow folder placeholder)
+data/*
+!data/.gitkeep
 
 # Outputs
-results/
-logs/
+results/*
+!results/.gitkeep
+
+logs/*
+!logs/.gitkeep
 
 # Bioinformatics files
 *.fastq
