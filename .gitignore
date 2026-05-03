@@ -1,0 +1,20 @@
+# Data (never track)
+data/
+
+# Outputs
+results/
+logs/
+
+# Bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.bam
+*.sam
+*.vcf
+*.gz
+
+# System / Python
+__pycache__/
+*.pyc
+.env
